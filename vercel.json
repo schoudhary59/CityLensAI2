@@ -1,0 +1,8 @@
+{
+  "version": 2,
+  "rewrites": [
+    { "source": "/api/generate", "destination": "/api/generate" },
+    { "source": "/api/translate", "destination": "/api/translate" },
+    { "source": "/(.*)", "destination": "/index.html" }
+  ]
+}

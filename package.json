@@ -1,0 +1,8 @@
+{
+  "name": "citylens-ai",
+  "version": "1.0.0",
+  "description": "Montgomery Alabama business permit guide powered by AI",
+  "engines": {
+    "node": "24.x"
+  }
+}
